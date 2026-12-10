@@ -3,7 +3,7 @@
  "package": "sgfmill",
  "version": "1.0.0",
  "title": "مكتبة sgfmill للغة APL",
- "description": "مكتبة sgfmill للغة APL. كلمات عربية للغة APL تلف حزمة sgfmill.",
+ "description": "قراءة ملفات ألعاب الطاولة بصيغة SGF بأسماء عربية: الألواح والنقلات.",
  "entry": "sgfmill_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
